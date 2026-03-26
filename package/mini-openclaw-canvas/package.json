@@ -1,0 +1,29 @@
+{
+  "name": "@mini-openclaw/canvas",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "test": "echo 'No tests yet'"
+  },
+  "dependencies": {
+    "@mini-openclaw/plugin-sdk": "workspace:*",
+    "@mini-openclaw/gateway": "workspace:*",
+    "ws": "^8.18.0",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.0.0",
+    "@types/ws": "^8.5.0"
+  }
+}

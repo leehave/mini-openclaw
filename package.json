@@ -1,0 +1,27 @@
+{
+  "name": "mini-openclaw",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mini OpenClaw - AI Agent Framework with pnpm monorepo",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean",
+    "cli": "pnpm --filter @mini-openclaw/cli",
+    "core": "pnpm --filter @mini-openclaw/core",
+    "gateway": "pnpm --filter @mini-openclaw/gateway",
+    "start": "pnpm cli start"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
